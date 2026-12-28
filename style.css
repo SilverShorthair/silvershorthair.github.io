@@ -52,6 +52,10 @@ a:active {
     text-shadow: 0px 0px 10px red, 0px 0px 10px red, 0px 0px 10px red, 0px 0px 10px red, 0px 0px 10px red, 0px 0px 10px red;
 }
 
+.slime {
+    color: rgb(50, 160, 93);
+}
+
 .shiny {
     background-image: linear-gradient(to right, #f45cff, #fb82ff, #ffffff, #9a00bd, #0c0026, #0d002a);
     height: 2px;
@@ -71,6 +75,10 @@ a:active {
 
 /* Buttons */
 
+header {
+/*    background-image: url("assets/stellarbutton.png")*/
+}
+
 .headerbuttons {
     color:white;
     border: 1px #1aa800 solid;
@@ -87,6 +95,27 @@ a:active {
 }
 
 .headerbuttons:active {
+    background-image: linear-gradient(to bottom, #afff82, #00bd01, #195719, #4e703c);
+    transform: translateY(2px);
+    padding-bottom: 3px;
+}
+
+.stellarbutton {
+    color:white;
+    border: 1px #05031a solid;
+    background-image: url("assets/stellarbutton.png");
+    backdrop-filter: blur(4px);
+    border-radius: 5px;
+    padding-bottom: 4px;
+}
+
+.stellarbutton:hover {
+    transform: translateY(-4px);
+    padding-bottom: 8px;
+    box-shadow: 1px 0px 4px #00bd01;
+}
+
+.stellarbutton:active {
     background-image: linear-gradient(to bottom, #afff82, #00bd01, #195719, #4e703c);
     transform: translateY(2px);
     padding-bottom: 3px;
