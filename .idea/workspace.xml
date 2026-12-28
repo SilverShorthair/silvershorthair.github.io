@@ -4,11 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="29714eb5-20e5-4d82-85dc-0dff144d206f" name="Changes" comment="Add dm_harryreid">
+    <list default="true" id="29714eb5-20e5-4d82-85dc-0dff144d206f" name="Changes" comment="Updated some stuff">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/OLD/ao3.html" beforeDir="false" afterPath="$PROJECT_DIR$/OLD/ao3.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/style.css" beforeDir="false" afterPath="$PROJECT_DIR$/style.css" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -25,7 +23,7 @@
   <component name="Git.Settings">
     <option name="RECENT_BRANCH_BY_REPOSITORY">
       <map>
-        <entry key="$PROJECT_DIR$" value="site-revamp" />
+        <entry key="$PROJECT_DIR$" value="main" />
       </map>
     </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
@@ -52,27 +50,28 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;JavaScript Debug.index.html.executor&quot;: &quot;Run&quot;,
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;stellaring-buttons&quot;,
-    &quot;javascript.preferred.runtime.type.id&quot;: &quot;node&quot;,
-    &quot;last_opened_file_path&quot;: &quot;/home/silver/Documents/silvershorthair.github.io&quot;,
-    &quot;list.type.of.created.stylesheet&quot;: &quot;CSS&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;project.propVCSSupport.DirectoryMappings&quot;,
-    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "JavaScript Debug.index.html.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "site-revamp",
+    "git.auto.fetch.suggestion.counter": "1",
+    "javascript.preferred.runtime.type.id": "node",
+    "last_opened_file_path": "/home/silver/Documents/silvershorthair.github.io",
+    "list.type.of.created.stylesheet": "CSS",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "project.propVCSSupport.DirectoryMappings",
+    "vue.rearranger.settings.migration": "true"
   }
-}</component>
+}]]></component>
   <component name="RunManager">
     <configuration name="index.html" type="JavascriptDebugType" temporary="true" nameIsGenerated="true" uri="http://localhost:63342/silvershorthair.github.io/index.html" useBuiltInWebServerPort="true">
       <method v="2" />
@@ -126,18 +125,7 @@
       <workItem from="1783549283201" duration="12781000" />
       <workItem from="1783563832050" duration="1352000" />
       <workItem from="1785360530268" duration="150000" />
-      <workItem from="1785360680746" duration="643000" />
-      <workItem from="1788313954761" duration="87000" />
-      <workItem from="1788314900714" duration="431000" />
-      <workItem from="1788633004126" duration="611000" />
-      <workItem from="1789271861275" duration="49000" />
-      <workItem from="1790648080544" duration="816000" />
-      <workItem from="1790653166974" duration="1237000" />
-      <workItem from="1792020213667" duration="2855000" />
-      <workItem from="1792196345446" duration="535000" />
-      <workItem from="1793315018084" duration="24000" />
-      <workItem from="1797210174606" duration="962000" />
-      <workItem from="1797470642301" duration="59000" />
+      <workItem from="1785360680746" duration="356000" />
     </task>
     <task id="LOCAL-00001" summary="Deleted CoolMusic.html as a test">
       <option name="closed" value="true" />
@@ -179,23 +167,7 @@
       <option name="project" value="LOCAL" />
       <updated>1783564974109</updated>
     </task>
-    <task id="LOCAL-00006" summary="Add dm_harryreid">
-      <option name="closed" value="true" />
-      <created>1785361091028</created>
-      <option name="number" value="00006" />
-      <option name="presentableId" value="LOCAL-00006" />
-      <option name="project" value="LOCAL" />
-      <updated>1785361091028</updated>
-    </task>
-    <task id="LOCAL-00007" summary="Add dm_harryreid">
-      <option name="closed" value="true" />
-      <created>1785361188785</created>
-      <option name="number" value="00007" />
-      <option name="presentableId" value="LOCAL-00007" />
-      <option name="project" value="LOCAL" />
-      <updated>1785361188785</updated>
-    </task>
-    <option name="localTasksCounter" value="8" />
+    <option name="localTasksCounter" value="6" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -204,7 +176,6 @@
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Deleted CoolMusic.html as a test" />
     <MESSAGE value="Full site revamp" />
-    <MESSAGE value="Add dm_harryreid" />
-    <option name="LAST_COMMIT_MESSAGE" value="Add dm_harryreid" />
+    <option name="LAST_COMMIT_MESSAGE" value="Full site revamp" />
   </component>
 </project>
